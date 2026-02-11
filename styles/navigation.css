@@ -1,0 +1,363 @@
+/* ====================================
+   Navigation Styles
+   Dropdown and Mobile Menu
+   ==================================== */
+
+/* Dropdown Menu - Hidden by Default */
+.nav-dropdown-menu {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Dropdown Menu Enhancement - Active State */
+.nav-dropdown-menu.dropdown-active {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+/* Disable hover-based dropdown behavior to avoid sticky open state */
+.group:hover .nav-dropdown-menu {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Chevron rotation when dropdown is open */
+.nav-dropdown-button.dropdown-open .lucide-chevron-down {
+  transform: rotate(180deg);
+}
+
+/* Mobile Menu Overlay */
+.mobile-menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(4px);
+  z-index: 998;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.mobile-menu-overlay.active {
+  opacity: 1;
+}
+
+/* Mobile Menu Panel */
+.mobile-menu-panel {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 85%;
+  max-width: 400px;
+  height: 100vh;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  border-left: 1px solid rgba(0, 255, 255, 0.2);
+  z-index: 999;
+  overflow-y: auto;
+  transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: -10px 0 50px rgba(0, 0, 0, 0.5);
+}
+
+.mobile-menu-panel.active {
+  right: 0;
+}
+
+/* Mobile Menu Header */
+.mobile-menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-menu-close {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-menu-close:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(0, 255, 255, 0.5);
+  color: #00ffff;
+}
+
+/* Mobile Menu Navigation */
+.mobile-menu-nav {
+  padding: 1rem 0;
+}
+
+.mobile-menu-link,
+.mobile-menu-cta {
+  display: block;
+  padding: 1rem 1.5rem;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+}
+
+.mobile-menu-link:hover,
+.mobile-menu-link:focus {
+  color: #00ffff;
+  background: rgba(0, 255, 255, 0.05);
+  border-left-color: #00ffff;
+}
+
+/* Mobile Menu Dropdown */
+.mobile-menu-dropdown {
+  margin: 0.5rem 0;
+}
+
+.mobile-menu-dropdown-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1rem 1.5rem;
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+  text-align: left;
+}
+
+.mobile-menu-dropdown-toggle:hover,
+.mobile-menu-dropdown-toggle.active {
+  color: #00ffff;
+  background: rgba(0, 255, 255, 0.05);
+  border-left-color: #00ffff;
+}
+
+.mobile-menu-dropdown-toggle svg {
+  transition: transform 0.3s ease;
+}
+
+.mobile-menu-dropdown-content {
+  display: none;
+  background: rgba(0, 0, 0, 0.3);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.mobile-menu-sublink {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.5rem 0.875rem 2.5rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+}
+
+.mobile-menu-sublink svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  stroke: #ff0066;
+  flex-shrink: 0;
+}
+
+.mobile-menu-sublink:hover {
+  color: #00ffff;
+  background: rgba(0, 255, 255, 0.05);
+}
+
+/* Mobile Menu CTA Button */
+.mobile-menu-cta {
+  margin: 1rem 1.5rem;
+  padding: 0.875rem 1.5rem;
+  background: linear-gradient(135deg, #00ffff 0%, #ff0066 100%);
+  color: #fff;
+  text-align: center;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border-left: none;
+  box-shadow: 0 4px 15px rgba(0, 255, 255, 0.3);
+}
+
+.mobile-menu-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 255, 255, 0.4);
+}
+
+/* Responsive Breakpoints */
+@media (min-width: 1280px) {
+  .mobile-menu-toggle {
+    display: none;
+  }
+}
+
+/* Desktop Dropdown Fix - Make it clickable not just hover */
+@media (min-width: 1280px) {
+  .nav-dropdown-menu {
+    /* Override hover-only behavior */
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  
+  .nav-dropdown-menu.dropdown-active {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 1279px) {
+  .mobile-menu-panel {
+    width: 90%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .mobile-menu-panel {
+    width: 100%;
+  }
+}
+
+/* Accessibility */
+.mobile-menu-link:focus,
+.mobile-menu-sublink:focus,
+.mobile-menu-dropdown-toggle:focus,
+.mobile-menu-close:focus {
+  outline: 2px solid #00ffff;
+  outline-offset: 2px;
+}
+
+/* Smooth scrolling for mobile menu */
+.mobile-menu-panel {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Prevent body scroll when mobile menu is open */
+body.mobile-menu-open {
+  overflow: hidden;
+}
+
+/* Fix for dropdown on touch devices */
+@media (hover: none) and (pointer: coarse) {
+  /* On touch devices, don't use hover - rely on JavaScript */
+  .nav-dropdown-menu {
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  
+  .nav-dropdown-menu.dropdown-active {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+  
+  /* Prevent group-hover from interfering */
+  .group:hover .nav-dropdown-menu {
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  
+  .group .nav-dropdown-menu.dropdown-active {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+}
+
+/* Ensure proper spacing under fixed navbar */
+body {
+  padding-top: 0;
+}
+
+main {
+  min-height: calc(100vh - var(--navbar-height, 4rem));
+}
+
+/* Responsive height adjustments */
+@media (min-width: 640px) {
+  main {
+    min-height: calc(100vh - var(--navbar-height, 4.5rem));
+  }
+}
+
+@media (min-width: 1024px) {
+  main {
+    min-height: calc(100vh - var(--navbar-height, 5rem));
+  }
+}
+
+/* Additional touch improvements */
+@media (max-width: 1279px) {
+  .nav-dropdown-button {
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+  
+  .mobile-menu-toggle {
+    -webkit-tap-highlight-color: transparent;
+    tap-highlight-color: transparent;
+  }
+}
+
+/* Prevent text selection on buttons during interaction */
+button {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Extra small devices (320px) */
+@media (max-width: 320px) {
+  .mobile-menu-panel {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .mobile-menu-link,
+  .mobile-menu-cta {
+    padding: 0.875rem 1rem;
+    font-size: 0.875rem;
+  }
+  
+  .mobile-menu-sublink {
+    padding: 0.75rem 1rem 0.75rem 2rem;
+    font-size: 0.8125rem;
+  }
+}
+
+/* Small devices (375px, 425px) */
+@media (min-width: 375px) and (max-width: 767px) {
+  .mobile-menu-header {
+    padding: 1.75rem 1.5rem;
+  }
+  
+  .mobile-menu-link,
+  .mobile-menu-dropdown-toggle {
+    padding: 1.125rem 1.5rem;
+  }
+}
+
+/* Medium devices (768px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .mobile-menu-panel {
+    max-width: 380px;
+  }
+}

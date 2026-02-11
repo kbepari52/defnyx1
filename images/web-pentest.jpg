@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="/@vite/client"></script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DEFNYX – Securing the Digital Future | Cybersecurity Services & Training</title>
+    <meta name="description" content="DEFNYX provides enterprise-grade cybersecurity services including VAPT, penetration testing, API security, and professional training programs. Red Team Precision. Blue Team Defense." />
+    <meta name="author" content="DEFNYX" />
+    <meta name="keywords" content="cybersecurity, VAPT, penetration testing, network security, API security, Android security, security training, red team, blue team" />
+
+    <meta property="og:title" content="DEFNYX – Securing the Digital Future" />
+    <meta property="og:description" content="Red Team Precision. Blue Team Defense. Enterprise-grade cybersecurity services and training." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/defnyx-new-logo.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@DEFNYX" />
+    <meta name="twitter:image" content="/defnyx-new-logo.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="image" href="/src/assets/hero-bg.jpg" fetchpriority="high">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap"></noscript>
+    
+    <!-- Razorpay Checkout Script -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    
+    <!-- CDN Library Dynamic Injector -->
+    <script src="/cdn-injector.js" defer></script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
